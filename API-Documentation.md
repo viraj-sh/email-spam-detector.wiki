@@ -22,7 +22,7 @@ Once the backend is running, the API can be accessed at:
 -   **POST `/api/v1/predict`** -- Predicts spam labels for one or more
     emails
 
-### Request Body
+#### Request Body
 
 | Field        | Type            | Required | Description                     |
 |-------------|-----------------|----------|---------------------------------|
