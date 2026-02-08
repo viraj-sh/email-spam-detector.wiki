@@ -28,6 +28,21 @@ Once the backend is running, the API can be accessed at:
     |-------------|-----------------|----------|---------------------------------|
     | email_texts | array[string]   | Yes      | List of email texts to classify |
 
+------------------------------------------------------------------------
+
+## 3. Retraining
+
+-   **POST `/api/v1/feedback`** -- Submit spam/ham feedback
+
+    **Request Body**
+
+    | Field        | Type            | Required | Description                     |
+    |-------------|-----------------|----------|---------------------------------|
+    | subject | string   | Yes      | Subject of the email |
+    | body_snippet | string   | Yes      | First few lines of email body |
+    | model_prediction | string   | Yes      | Prediction made by model: either "spam" or "ham" |
+    | user_claim | string   | Yes      | User's correction: either "spam" or "ham" |
+
 ---
 
 # Response Format
